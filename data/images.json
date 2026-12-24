@@ -1,0 +1,648 @@
+{
+ "/linux/shell/before-launcher.webp": {
+  "width": 1280,
+  "height": 719,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/before-launcher-640.webp",
+    640
+   ]
+  ]
+ },
+ "/linux/shell/before-quick-panel.webp": {
+  "width": 1280,
+  "height": 719,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/before-quick-panel-640.webp",
+    640
+   ]
+  ]
+ },
+ "/linux/shell/before-settings.webp": {
+  "width": 1280,
+  "height": 719,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/before-settings-640.webp",
+    640
+   ]
+  ]
+ },
+ "/linux/shell/before-workspaces.webp": {
+  "width": 1280,
+  "height": 719,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/before-workspaces-640.webp",
+    640
+   ]
+  ]
+ },
+ "/linux/shell/desktop-red.webp": {
+  "width": 1920,
+  "height": 1080,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/desktop-red-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/desktop-red-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/desktop.webp": {
+  "width": 1920,
+  "height": 1080,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/desktop-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/desktop-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/editor-red.webp": {
+  "width": 1920,
+  "height": 1080,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/editor-red-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/editor-red-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/editor.webp": {
+  "width": 1920,
+  "height": 1080,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/editor-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/editor-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/light-cones.webp": {
+  "width": 1920,
+  "height": 1080,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/light-cones-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/light-cones-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/lock-cinematic.webp": {
+  "width": 1600,
+  "height": 900,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/lock-cinematic-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/lock-cinematic-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/lock-minimal.webp": {
+  "width": 1600,
+  "height": 900,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/lock-minimal-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/lock-minimal-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/lock-notebook.webp": {
+  "width": 1600,
+  "height": 900,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/lock-notebook-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/lock-notebook-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/linux/shell/lock-red.webp": {
+  "width": 1600,
+  "height": 900,
+  "full": false,
+  "sizes": [
+   [
+    "/linux/shell/web/lock-red-960.webp",
+    960
+   ],
+   [
+    "/linux/shell/web/lock-red-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/0D2FBDCA-F764-407E-87C4-2FF9AD20F851.jpeg": {
+  "width": 2796,
+  "height": 1573,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/web/0D2FBDCA-F764-407E-87C4-2FF9AD20F851-480.webp",
+    480
+   ],
+   [
+    "/photos/web/0D2FBDCA-F764-407E-87C4-2FF9AD20F851-720.webp",
+    720
+   ],
+   [
+    "/photos/web/0D2FBDCA-F764-407E-87C4-2FF9AD20F851-1080.webp",
+    1080
+   ],
+   [
+    "/photos/web/0D2FBDCA-F764-407E-87C4-2FF9AD20F851-1600.webp",
+    1600
+   ]
+  ]
+ },
+ "/photos/IMG_3813.jpeg": {
+  "width": 1536,
+  "height": 1024,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/web/IMG_3813-480.webp",
+    480
+   ],
+   [
+    "/photos/web/IMG_3813-720.webp",
+    720
+   ],
+   [
+    "/photos/web/IMG_3813-1080.webp",
+    1080
+   ],
+   [
+    "/photos/web/IMG_3813-1536.webp",
+    1536
+   ]
+  ]
+ },
+ "/photos/IMG_3821.jpeg": {
+  "width": 1536,
+  "height": 1024,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/web/IMG_3821-720.webp",
+    720
+   ],
+   [
+    "/photos/web/IMG_3821-1080.webp",
+    1080
+   ],
+   [
+    "/photos/web/IMG_3821-1536.webp",
+    1536
+   ]
+  ]
+ },
+ "/photos/_MG_3335_Original.jpeg": {
+  "width": 1536,
+  "height": 1023,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/web/_MG_3335_Original-480.webp",
+    480
+   ],
+   [
+    "/photos/web/_MG_3335_Original-720.webp",
+    720
+   ],
+   [
+    "/photos/web/_MG_3335_Original-1080.webp",
+    1080
+   ],
+   [
+    "/photos/web/_MG_3335_Original-1536.webp",
+    1536
+   ]
+  ]
+ },
+ "/photos/collection/billiard-sculptures.jpg": {
+  "width": 1280,
+  "height": 605,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/billiard-sculptures-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/billiard-sculptures-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/billiard-sculptures-1080.webp",
+    1080
+   ],
+   [
+    "/photos/collection/web/billiard-sculptures-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/collection/courtyard.jpg": {
+  "width": 1280,
+  "height": 605,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/courtyard-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/courtyard-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/courtyard-1080.webp",
+    1080
+   ],
+   [
+    "/photos/collection/web/courtyard-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/collection/cupcake.jpg": {
+  "width": 1280,
+  "height": 853,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/cupcake-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/cupcake-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/cupcake-1080.webp",
+    1080
+   ],
+   [
+    "/photos/collection/web/cupcake-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/collection/eria-card.jpg": {
+  "width": 1280,
+  "height": 960,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/eria-card-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/eria-card-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/eria-card-1080.webp",
+    1080
+   ],
+   [
+    "/photos/collection/web/eria-card-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/collection/grill.jpg": {
+  "width": 853,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/grill-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/grill-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/grill-853.webp",
+    853
+   ]
+  ]
+ },
+ "/photos/collection/metal-casings.jpg": {
+  "width": 960,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/metal-casings-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/metal-casings-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/metal-casings-960.webp",
+    960
+   ]
+  ]
+ },
+ "/photos/collection/product-arrangement.jpg": {
+  "width": 1280,
+  "height": 853,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/product-arrangement-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/product-arrangement-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/product-arrangement-1080.webp",
+    1080
+   ],
+   [
+    "/photos/collection/web/product-arrangement-1280.webp",
+    1280
+   ]
+  ]
+ },
+ "/photos/collection/product-line.jpg": {
+  "width": 853,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/product-line-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/product-line-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/product-line-853.webp",
+    853
+   ]
+  ]
+ },
+ "/photos/collection/purple-lens.jpg": {
+  "width": 853,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/purple-lens-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/purple-lens-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/purple-lens-853.webp",
+    853
+   ]
+  ]
+ },
+ "/photos/collection/shark-card.jpg": {
+  "width": 851,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/shark-card-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/shark-card-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/shark-card-851.webp",
+    851
+   ]
+  ]
+ },
+ "/photos/collection/waterfall.jpg": {
+  "width": 960,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/waterfall-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/waterfall-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/waterfall-960.webp",
+    960
+   ]
+  ]
+ },
+ "/photos/collection/white-facade.jpg": {
+  "width": 960,
+  "height": 1280,
+  "full": true,
+  "sizes": [
+   [
+    "/photos/collection/web/white-facade-480.webp",
+    480
+   ],
+   [
+    "/photos/collection/web/white-facade-720.webp",
+    720
+   ],
+   [
+    "/photos/collection/web/white-facade-960.webp",
+    960
+   ]
+  ]
+ },
+ "/photos/edits/dog.webp": {
+  "width": 1536,
+  "height": 1024,
+  "full": false,
+  "sizes": [
+   [
+    "/photos/edits/web/dog-480.webp",
+    480
+   ],
+   [
+    "/photos/edits/web/dog-720.webp",
+    720
+   ],
+   [
+    "/photos/edits/web/dog-1080.webp",
+    1080
+   ]
+  ]
+ },
+ "/photos/edits/rodrigo.webp": {
+  "width": 948,
+  "height": 1659,
+  "full": false,
+  "sizes": [
+   [
+    "/photos/edits/web/rodrigo-480.webp",
+    480
+   ],
+   [
+    "/photos/edits/web/rodrigo-720.webp",
+    720
+   ]
+  ]
+ },
+ "/photos/edits/shelf.webp": {
+  "width": 1536,
+  "height": 1024,
+  "full": false,
+  "sizes": [
+   [
+    "/photos/edits/web/shelf-480.webp",
+    480
+   ],
+   [
+    "/photos/edits/web/shelf-720.webp",
+    720
+   ],
+   [
+    "/photos/edits/web/shelf-1080.webp",
+    1080
+   ]
+  ]
+ },
+ "/swarm/chat-1366.webp": {
+  "width": 2049,
+  "height": 1275,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/chat-1366-960.webp",
+    960
+   ],
+   [
+    "/swarm/web/chat-1366-1366.webp",
+    1366
+   ]
+  ]
+ },
+ "/swarm/chat-390.webp": {
+  "width": 780,
+  "height": 1688,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/chat-390-480.webp",
+    480
+   ]
+  ]
+ },
+ "/swarm/mission-1366.webp": {
+  "width": 2049,
+  "height": 1275,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/mission-1366-960.webp",
+    960
+   ],
+   [
+    "/swarm/web/mission-1366-1366.webp",
+    1366
+   ]
+  ]
+ },
+ "/swarm/mission-390.webp": {
+  "width": 780,
+  "height": 1688,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/mission-390-480.webp",
+    480
+   ]
+  ]
+ },
+ "/swarm/squad-1366.webp": {
+  "width": 2049,
+  "height": 1275,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/squad-1366-960.webp",
+    960
+   ],
+   [
+    "/swarm/web/squad-1366-1366.webp",
+    1366
+   ]
+  ]
+ },
+ "/swarm/squad-390.webp": {
+  "width": 780,
+  "height": 1688,
+  "full": false,
+  "sizes": [
+   [
+    "/swarm/web/squad-390-480.webp",
+    480
+   ]
+  ]
+ }
+}

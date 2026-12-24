@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "resident-evil-2",
+    "title": "Resident Evil 2",
+    "edition": "PlayStation · 1998",
+    "src": "games/resident-evil-2.webp",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/4/40/NTSC_Resident_Evil_2_Cover.png",
+    "field": "#0b0c10",
+    "ink": "#e8685c"
+  },
+  {
+    "slug": "fate-hollow-ataraxia",
+    "title": "Fate/hollow ataraxia",
+    "edition": "Windows · 2005",
+    "src": "games/fate-hollow-ataraxia.webp",
+    "source": "https://en.wikipedia.org/wiki/Fate/Hollow_Ataraxia",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/a/aa/Fate_hollow_ataraxia_game_DVD_cover.jpg",
+    "field": "#eddad4",
+    "ink": "#7a1620"
+  },
+  {
+    "slug": "mega-man-x8",
+    "title": "Mega Man X8",
+    "edition": "PlayStation 2 · 2004",
+    "src": "games/mega-man-x8.webp",
+    "source": "https://en.wikipedia.org/wiki/Mega_Man_X8",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/b/b3/Mega_Man_X8_Coverart.png",
+    "field": "#b04620",
+    "ink": "#fff0d8"
+  },
+  {
+    "slug": "destiny",
+    "title": "Destiny",
+    "edition": "2014",
+    "src": "games/destiny.webp",
+    "source": "https://en.wikipedia.org/wiki/Destiny_(video_game)",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/0/06/Destiny_XBO.jpg",
+    "field": "#3a4854",
+    "ink": "#e4ecf2"
+  },
+  {
+    "slug": "super-mario-64-ds",
+    "title": "Super Mario 64 DS",
+    "edition": "Nintendo DS · 2004",
+    "src": "games/super-mario-64-ds.webp",
+    "source": "https://en.wikipedia.org/wiki/Super_Mario_64_DS",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/1/12/Super_Mario_64_DS_Coverart.png",
+    "field": "#39549b",
+    "ink": "#ffffff"
+  },
+  {
+    "slug": "prince-of-persia",
+    "title": "Prince of Persia: The Sands of Time",
+    "edition": "2003",
+    "src": "games/prince-of-persia.webp",
+    "source": "https://en.wikipedia.org/wiki/Prince_of_Persia:_The_Sands_of_Time",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/8/86/Sands_of_time_cover.jpg",
+    "field": "#60562a",
+    "ink": "#fff3c4"
+  },
+  {
+    "slug": "splatoon-raiders",
+    "title": "Splatoon Raiders",
+    "edition": "Nintendo Switch 2 · 2026",
+    "src": "games/splatoon-raiders.webp",
+    "source": "https://en.wikipedia.org/wiki/Splatoon_Raiders",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/b/ba/SplatoonRaidersCoverArt.jpg",
+    "field": "#1f4a42",
+    "ink": "#f0dc5a"
+  },
+  {
+    "slug": "elden-ring",
+    "title": "Elden Ring",
+    "edition": "2022",
+    "src": "games/elden-ring.webp",
+    "source": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
+    "field": "#0c1a17",
+    "ink": "#d9b566"
+  },
+  {
+    "slug": "honkai-star-rail",
+    "title": "Honkai: Star Rail",
+    "edition": "2023",
+    "src": "games/honkai-star-rail.webp",
+    "source": "https://store.playstation.com/en-us/product/UP7478-PPSA08459_00-OSSIEASTARRAIL00/",
+    "artwork": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1103/dcc7704fa2c06188b722550d1d37476f1695762cf9b58537.jpg",
+    "field": "#222d5a",
+    "ink": "#e4e7ff"
+  },
+  {
+    "slug": "pokemon-white-2",
+    "title": "Pokémon White Version 2",
+    "edition": "Nintendo DS · 2012",
+    "src": "games/pokemon-white-2.webp",
+    "source": "https://www.mobygames.com/game/58348/pokemon-white-version-2/cover/group-94522/cover-258470/",
+    "artwork": "https://cdn.mobygames.com/covers/6690123-pokemon-white-version-2-nintendo-ds-front-cover.jpg",
+    "field": "#f3f0ee",
+    "ink": "#4e474b"
+  },
+  {
+    "slug": "pokemon-moon",
+    "title": "Pokémon Moon",
+    "edition": "Nintendo 3DS · 2016",
+    "src": "games/pokemon-moon.webp",
+    "source": "https://rotomlabs.net/sun-moon",
+    "artwork": "https://static.rotomlabs.net/images/boxart/moon-boxart.jpg",
+    "field": "#383168",
+    "ink": "#f0f0ff"
+  },
+  {
+    "slug": "gta-iv",
+    "title": "Grand Theft Auto IV",
+    "edition": "2008",
+    "src": "games/gta-iv.webp",
+    "source": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/b/b7/Grand_Theft_Auto_IV_cover.jpg",
+    "field": "#191716",
+    "ink": "#f1f3ef"
+  },
+  {
+    "slug": "alien-hominid-hd",
+    "title": "Alien Hominid HD",
+    "edition": "HD edition",
+    "src": "games/alien-hominid-hd.webp",
+    "source": "https://store.steampowered.com/app/1285360/Alien_Hominid_HD/",
+    "artwork": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285360/library_600x900.jpg",
+    "field": "#37a160",
+    "ink": "#0c1a10"
+  },
+  {
+    "slug": "skyrim",
+    "title": "The Elder Scrolls V: Skyrim",
+    "edition": "2011",
+    "src": "games/skyrim.webp",
+    "source": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V:_Skyrim",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/1/15/The_Elder_Scrolls_V_Skyrim_cover.png",
+    "field": "#15181b",
+    "ink": "#c3c8cc"
+  },
+  {
+    "slug": "mario-kart-64",
+    "title": "Mario Kart 64",
+    "edition": "Nintendo 64 · 1996",
+    "src": "games/mario-kart-64.webp",
+    "source": "https://en.wikipedia.org/wiki/Mario_Kart_64",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/a/a1/Mario_Kart_64.jpg",
+    "field": "#c73645",
+    "ink": "#ffffff"
+  },
+  {
+    "slug": "minecraft",
+    "title": "Minecraft",
+    "edition": "2011",
+    "src": "games/minecraft.webp",
+    "source": "https://games.gg/minecraft/",
+    "artwork": "https://assets.games.gg/minecraft_game_cover_3440464e5b.jpeg",
+    "field": "#8eb5df",
+    "ink": "#16240c"
+  },
+  {
+    "slug": "splatoon-3",
+    "title": "Splatoon 3",
+    "edition": "Nintendo Switch · 2022",
+    "src": "games/splatoon-3.webp",
+    "source": "https://en.wikipedia.org/wiki/Splatoon_3",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/4/4f/Splatoon.3.jpg",
+    "field": "#493ddc",
+    "ink": "#f3ee5a"
+  },
+  {
+    "slug": "resident-evil-revelations",
+    "title": "Resident Evil Revelations",
+    "edition": "2012",
+    "src": "games/resident-evil-revelations.webp",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil:_Revelations",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/f/f9/Resident_evil_rev._2012_Capcom.png",
+    "field": "#1a314e",
+    "ink": "#cfe6ee"
+  },
+  {
+    "slug": "resident-evil-outbreak",
+    "title": "Resident Evil Outbreak",
+    "edition": "PlayStation 2 · 2003",
+    "src": "games/resident-evil-outbreak.webp",
+    "source": "https://en.wikipedia.org/wiki/Resident_Evil_Outbreak",
+    "artwork": "https://upload.wikimedia.org/wikipedia/en/a/ad/Re_outbreak_a.jpg",
+    "field": "#590a0a",
+    "ink": "#ffcf87"
+  },
+  {
+    "slug": "fate-grand-order",
+    "title": "Fate/Grand Order",
+    "edition": "2015",
+    "src": "games/fate-grand-order.webp",
+    "source": "https://www.imdb.com/title/tt5761766/",
+    "artwork": "https://m.media-amazon.com/images/M/MV5BZTI0ODdiMGQtMTEyYy00MDQ3LWJmMjctZGIxMmYyZTUzNTRiXkEyXkFqcGc%40._V1_.jpg",
+    "field": "#5cb0e9",
+    "ink": "#0b1d2c"
+  }
+]

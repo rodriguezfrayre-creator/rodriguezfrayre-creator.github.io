@@ -1,0 +1,23 @@
+/* Colors of everything that is not a photograph or a game. Photographs and games keep theirs in dist/data/photographs.json and dist/games-data.json. */
+[data-tone=collection]{--f:#43283f;--c:#ffb35c;--r:1.5;--mw:1200px}
+[data-tone=about]{--f:#1c2740;--c:#f1cd94}
+[data-wk="1"]{--f:#c6e04a;--c:#17260f}
+[data-wk="3"]{--f:#f0f3d8;--c:#17301f}
+[data-wk="2"]{--f:#17301f;--c:#d3ec6c}
+[data-lx="0"],[data-lx="1"]{--f:#8fdcea;--c:#0f2f38}
+[data-lx="2"]{--f:#17344a;--c:#a5e3f0}
+[data-lx="3"]{--f:#36a2b5;--c:#06181c}
+[data-lx="4"]{--f:#f6f4ed;--c:#17434d}
+[data-lx="5"]{--f:#cdd8f7;--c:#1b2250}
+[data-lx="6"]{--f:#c43f4a;--c:#fff4ea}
+[data-lx="7"]{--f:#f2b6e6;--c:#2a0f33}
+[data-wall=red] [data-lx="0"]{--f:#8d1019;--c:#ffd9d6}
+[data-wall=red] [data-lx="1"]{--f:#ffb2b7;--c:#2b1015}
+[data-wall=red] [data-lx="3"]{--f:#dd5560;--c:#170407}
+[data-wall=red] [data-lx="4"]{--f:#28222a;--c:#ffb2b7}
+[data-wall=red] [data-lx="5"]{--f:#4a0d14;--c:#ffd9d6}
+[data-sw="0"]{--f:#070b14;--c:#63d8e8}
+[data-sw="1"]{--f:#ffb2b7;--c:#2b1015}
+[data-sw="2"]{--f:#63d8e8;--c:#070b14}
+[data-sw="3"]{--f:#8f1f50;--c:#ffd9e8}
+.unit-2{--f:#6a3f9b;--c:#f0e2ff}.unit-1{--f:#8f1f50;--c:#ffd9e8}.unit-3{--f:#3558a0;--c:#e0eaff}.unit-4{--f:#14735f;--c:#dcfff4}.unit-5{--f:#99492a;--c:#ffe8dc}.unit-6{--f:#7a5a12;--c:#fff0c8}.unit-7{--f:#3b4652;--c:#e4edf5}
